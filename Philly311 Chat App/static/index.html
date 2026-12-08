@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0f4d90">
+  <meta name="description" content="An unofficial embedded-chat concept for Philadelphia 311.">
+  <title>Philly 311 Chat · Embedded chat preview</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+  <script src="/features.js" defer></script>
+  <script src="/photo-privacy.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#question">Skip to chat</a>
+  <div id="site-preview">
+  <div class="preview-notice">DESIGN PREVIEW <span>Unofficial student prototype · Not a City service</span></div>
+  <header class="city-header">
+    <a class="city-wordmark" href="https://www.phila.gov/" target="_blank" rel="noopener noreferrer">City of <strong>Philadelphia</strong></a>
+    <nav aria-label="City resources"><a href="https://www.phila.gov/services/" target="_blank" rel="noopener noreferrer">Services</a><a href="https://www.phila.gov/departments/" target="_blank" rel="noopener noreferrer">Departments</a></nav>
+  </header>
+  <div class="department-heading"><div><p>City of Philadelphia / Departments</p><h1>Philly311</h1><p>Your connection to non-emergency City services.</p></div></div>
+  <nav class="department-nav" aria-label="Philly311 resources"><a class="current" href="https://www.phila.gov/departments/philly311/" target="_blank" rel="noopener noreferrer">Home ↗</a><a href="https://www.phila.gov/departments/philly311/our-process/" target="_blank" rel="noopener noreferrer">Our process ↗</a><a href="https://www.phila.gov/departments/philly311/" target="_blank" rel="noopener noreferrer">Visit official Philly311 ↗</a></nav>
+  <main class="host-content" id="page-content">
+    <section><h2>Services</h2><div class="service-links"><a href="https://www.phila.gov/services/property-lots-housing/submit-a-service-request-with-311/" target="_blank" rel="noopener noreferrer">Submit a service request with 311 <span>→</span></a><a href="https://www.phila.gov/services/property-lots-housing/track-a-service-request-with-311/" target="_blank" rel="noopener noreferrer">Track a service request with 311 <span>→</span></a></div></section>
+    <section class="host-about"><h2>What we do</h2><p>Get help finding City information, reporting a neighborhood issue, or reaching the right department.</p><h3>Contact Philly311</h3><p>Call <a href="tel:311">311</a> in Philadelphia, or <a href="tel:2156868686">(215) 686-8686</a> from outside the city.</p><p>Monday–Friday, 8 a.m.–8 p.m.</p></section>
+    <p class="preview-caption">Embedded chat concept. This simplified page is a local preview; <a href="https://www.phila.gov/departments/philly311/" target="_blank" rel="noopener noreferrer">open the official Philly311 website ↗</a>.</p>
+  </main>
+  </div>
+
+  <section class="chat-widget" id="chat-widget" aria-labelledby="chat-title" hidden>
+    <header class="widget-header">
+      <span class="widget-mark" aria-hidden="true">311</span>
+      <div class="widget-title"><h2 id="chat-title">Philly 311 Chat</h2><p>Virtual assistant · Unofficial prototype</p></div>
+      <button type="button" id="chat-expand" class="icon-button" aria-label="Expand chat to full screen" aria-pressed="false" aria-controls="chat-widget" title="Expand chat to full screen"><svg id="chat-expand-icon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><svg id="chat-restore-icon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" hidden><path d="M3 8h5V3m8 0v5h5M8 21v-5H3m13 5v-5h5"/></svg></button>
+      <button type="button" id="chat-minimize" class="icon-button" aria-label="Minimize chat" title="Minimize chat">−</button>
+    </header>
+    <div class="widget-utilities">
+      <button type="button" id="location-open" class="utility-button">⌖ <span>Your location</span></button>
+      <label class="language-label" for="language"><span class="sr-only">Language / Idioma</span><select id="language" aria-label="Language / Idioma"><option value="en">English</option><option value="es">Español</option></select></label>
+      <details class="chat-menu" id="chat-menu"><summary aria-label="Chat options">•••</summary><div class="chat-menu-items">
+        <button type="button" id="new-chat">New chat</button>
+        <button type="button" id="clear-visit">Clear this visit</button>
+        <button type="button" data-tool="report">Prepare a report</button>
+        <button type="button" data-tool="tracking">Tracking demo</button>
+        <button type="button" data-tool="resources">Other agencies</button>
+        <button type="button" data-tool="human">Human help</button>
+        <button type="button" data-tool="status">Service status</button>
+        <button type="button" id="about-open">About &amp; privacy</button>
+      </div></details>
+    </div>
+    <div class="conversation-scroll" id="conversation-scroll">
+      <details id="location-panel" class="location-panel"><summary>Your location <span>Optional</span></summary>
+        <section class="location-section" aria-label="Address lookup">
+          <p class="muted">Add an address for collection days, nearby closure permits, and service districts.</p>
+          <form id="address-form"><label class="field-label" for="address">Philadelphia street address</label><input id="address" name="address" autocomplete="street-address" placeholder="e.g. 1400 John F Kennedy Blvd" maxlength="180" required><button class="primary" id="address-submit" type="submit">Find my address →</button></form>
+          <div id="address-status" class="status" role="status" aria-live="polite"></div><div id="address-matches"></div>
+          <div id="selected-location" hidden><div class="selected-card"><p id="location-label"></p><div id="location-summary"></div><button type="button" id="remove-address" class="text-button">Change or remove address</button></div></div>
+          <p class="privacy-note">Address lookups use Census and City mapping services. Kept in this tab for your visit.</p>
+        </section>
+      </details>
+      <section class="welcome" id="welcome">
+        <div class="welcome-message"><h3>How can I help?</h3><p>Ask me about Philadelphia City services. Choose a question or type your own below.</p></div>
+        <p class="starter-label">Common questions</p>
+        <div class="starter-grid">
+          <button class="starter" data-question="When is my trash day?">When is my trash day?</button>
+          <button class="starter" data-question="How do I contact L&amp;I district offices?">How do I contact L&amp;I?</button>
+          <button class="starter" data-question="How do I get or renew a Rental License?">Get or renew a Rental License</button>
+          <button class="starter" data-question="How do I make an appointment with the Permit and License Center?">Book a permit appointment</button>
+          <button class="starter" data-question="What is my police district?">Find my police district</button>
+        </div>
+      </section>
+      <section class="messages" id="messages" role="log" aria-label="Conversation" aria-live="polite" aria-relevant="additions"></section>
+    </div>
+    <div class="composer-area"><div id="chat-status" role="status" class="chat-status"></div><form id="chat-form" class="composer"><label class="sr-only" for="question">Ask a Philadelphia 311 question</label><textarea id="question" name="question" placeholder="Type your question…" rows="1" maxlength="1000" required></textarea><button type="submit" id="send" aria-label="Send question">↑</button></form><div class="composer-footer"><button type="button" data-tool="human">Talk to a person</button><span>Emergency? Call <a href="tel:911">911</a></span></div><span id="mode" class="sr-only">Prepared FAQs and published City data</span></div>
+  </section>
+  <button type="button" id="chat-launcher" class="chat-launcher" aria-controls="chat-widget" aria-expanded="false"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 11a8 8 0 0 1-8 8H5l-3 3V11a9 9 0 0 1 18 0Z"/><path d="M7 9h8M7 13h6"/></svg><span>Philly 311 Chat</span></button>
+  <dialog id="about-dialog" aria-labelledby="about-title"><div class="dialog-header"><h2 id="about-title">A little about your guide.</h2><button type="button" id="about-close" aria-label="Close information">×</button></div><p>Philly 311 Chat is an unofficial student prototype. It is not affiliated with the City and cannot submit reports, dispatch help, or check private case records.</p><h3>Where answers come from</h3><p>Prepared FAQs link to official City pages. Questions about voting are referred to official election websites, with a direct link to the responsible office. Referral links do not automatically include your selected address. The five featured FAQs were reviewed against the City’s September 10, 2026 article on November 27, 2026. Other content review dates appear on individual answers; prepared guidance is not refreshed automatically. Address lookups use the U.S. Census Geocoder and Philadelphia’s published mapping layers. A matched address is an estimate along a street, not property verification. Dataset dates appear with location answers. Road-closure searches query published permits within a quarter mile of the confirmed address and show retrieval and source edit times. They do not confirm real-time road conditions.</p><h3>Your address & this conversation</h3><p>The app keeps your location and messages in this browser tab’s memory, not browser storage. It does not write them to a database or application logs. Your project folder may be synced by your computer’s storage provider, but the app does not save chat content there.</p><p>Looking up an address sends it to the U.S. Census Bureau. Confirming a match sends its coordinates to the City’s ArcGIS mapping service. A road-closure search or refresh also sends those coordinates to the City’s public ArcGIS service. Those providers may keep their own logs. You can use general FAQs without entering an address. Remove your address or close this tab to clear the active location. New chat clears messages, report drafts, photos, and feedback, and keeps your selected address. Clear this visit also removes the address and cancels pending requests in this tab. Copies already downloaded or placed on your clipboard remain outside the app. Guided report text is sent only to this local server to prepare a summary; it is not submitted to the City. Photos stay in the tab unless you explicitly consent to optional OpenAI image analysis. The local crop and opaque-cover tools let you remove private areas. Export and optional analysis re-encode pixels without copying original file metadata. Review the visible result; this does not guarantee all identifying information has been removed. Feedback stays in the tab and can be downloaded; it is not sent to the City or developer.</p><h3>Languages and demonstrations</h3><p>English and Spanish are supported for core tools and prepared FAQ answers. Official documents, map records, and some notices may remain in English. These are prototype translations, not certified translations. Use Human help to request an interpreter through 311. Tracking uses only fictional DEMO cases; it never retrieves real case status.</p><h3>Conversation rules</h3><p>Profanity alone does not block service questions. Recognized abusive requests receive a brief boundary, and threats receive immediate-danger guidance. Repeated or rapid messages may trigger a 15-second pause. These are prototype phrase rules and may miss or misunderstand wording. The app cannot dispatch help or file emergency reports. Temporary message-limit records use a random visit ID, timestamps, and message hashes in memory; no original message text is stored for these limits. Inactive records are removed after five minutes.</p><h3>Optional AI</h3><p>Without an API key this app uses topic matching. If the project owner enables OpenAI, questions that do not match a supported topic locally are sent to OpenAI for topic recognition. Don’t include sensitive information in questions. Answers still come from prepared City FAQs and map results. Optional photo classification requires a compatible image-capable OpenAI model and your explicit consent before a photo is sent. A suggestion must be confirmed by you. Without that connection, photos are previewed locally and categories are suggested only from your written description.</p><p><a href="https://www.phila.gov/departments/philly311/" target="_blank" rel="noopener noreferrer">Visit official Philly311 ↗</a></p></dialog>
+</body>
+</html>

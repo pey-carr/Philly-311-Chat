@@ -1,0 +1,262 @@
+{
+  "reviewed": "2026-12-07",
+  "review_scope": "Prepared service summaries and sources; not live availability or eligibility verification.",
+  "services": [
+    {
+      "id": "traffic_signal",
+      "title": "Report a traffic signal problem",
+      "title_es": "Reportar un problema con un semáforo",
+      "agency": "Department of Streets",
+      "scope": "311",
+      "reviewed": "2026-12-07",
+      "source": "https://www.phila.gov/2023-09-14-how-to-report-quality-of-life-concerns-in-your-neighborhood/",
+      "paragraphs": [
+        "For a traffic signal that is out, flashing, or stuck on a color, use the City’s traffic-light reporting link on the official page. Describe the intersection and the signal problem. This chat cannot inspect the intersection or dispatch staff."
+      ],
+      "paragraphs_es": [
+        "Para un semáforo apagado, intermitente o atascado en un color, use el enlace municipal de reporte de semáforos de la página oficial. Indique la intersección y el problema. Este chat no inspecciona ni envía personal."
+      ],
+      "search_en": "traffic signal traffic light intersection red amber green stuck blinking not changing pedestrian crossing signal",
+      "search_es": "semaforo interseccion luz roja verde amarilla cruce peatonal no cambia parpadea"
+    },
+    {
+      "id": "recycling_bin",
+      "title": "Get a recycling bin",
+      "title_es": "Conseguir un contenedor de reciclaje",
+      "agency": "Department of Sanitation",
+      "scope": "311",
+      "reviewed": "2026-12-07",
+      "source": "https://www.phila.gov/services/trash-recycling-city-upkeep/get-a-recycling-bin/",
+      "paragraphs": [
+        "Philadelphia residents can get a City recycling bin at a sanitation convenience center. Check the official page for residency documents, limits, and locations, and call ahead to check availability."
+      ],
+      "paragraphs_es": [
+        "Residentes de Filadelfia pueden conseguir un contenedor municipal en un centro de saneamiento. Consulte documentos de residencia, límites y ubicaciones en la página oficial; llame antes para comprobar disponibilidad."
+      ],
+      "search_en": "get new replacement blue recycling bin container missing stolen broken need cart",
+      "search_es": "conseguir reemplazar contenedor azul recipiente reciclaje roto robado necesito"
+    },
+    {
+      "id": "dropoff",
+      "title": "Find a trash or recycling drop-off center",
+      "title_es": "Buscar un centro para dejar basura o reciclaje",
+      "agency": "Department of Sanitation",
+      "scope": "311",
+      "reviewed": "2026-12-07",
+      "source": "https://www.phila.gov/services/trash-recycling-city-upkeep/find-a-sanitation-convenience-center-to-drop-off-trash-or-recycling/",
+      "paragraphs": [
+        "Use the City’s sanitation convenience center directory for drop-off locations, hours, residency requirements, and accepted materials. Check the rules for your material before making a trip; not all waste is accepted."
+      ],
+      "paragraphs_es": [
+        "Use el directorio municipal de centros de saneamiento para ubicaciones, horarios, residencia y materiales aceptados. Revise las reglas del material antes de viajar; no se acepta toda clase de residuos."
+      ],
+      "search_en": "sanitation convenience center dump transfer station take garbage trash recycling drop off electronics television computer old monitor tires yard waste",
+      "search_es": "centro saneamiento llevar basura reciclaje punto limpio electronicos televisor computadora neumaticos residuos de jardin"
+    },
+    {
+      "id": "hazardous_waste",
+      "title": "Find household hazardous-waste disposal options",
+      "title_es": "Consultar eliminación de residuos domésticos peligrosos",
+      "agency": "Department of Sanitation",
+      "scope": "311",
+      "reviewed": "2026-12-07",
+      "source": "https://www.phila.gov/services/trash-recycling-city-upkeep/dispose-of-household-hazardous-waste/",
+      "paragraphs": [
+        "For routine disposal of household chemicals, use the City’s hazardous-waste page and recycling/donation finder. Check accepted materials and current collection arrangements. This is disposal guidance, not a response to an active spill, exposure, or fire."
+      ],
+      "paragraphs_es": [
+        "Para desechar productos químicos domésticos, consulte residuos peligrosos y el buscador municipal de reciclaje/donación. Revise los materiales aceptados y las opciones actuales. Esto no es atención a un derrame, exposición o incendio activos."
+      ],
+      "search_en": "dispose disposal old paint chemicals solvent motor oil pesticide antifreeze gasoline household hazardous waste batteries collection event",
+      "search_es": "desechar pintura quimicos disolvente aceite pesticida anticongelante gasolina residuos peligrosos pilas evento"
+    },
+    {
+      "id": "donation",
+      "title": "Find donation and recycling locations",
+      "title_es": "Buscar lugares de donación y reciclaje",
+      "agency": "Department of Sanitation",
+      "scope": "311",
+      "reviewed": "2026-12-07",
+      "source": "https://www.phila.gov/recycling-donation-finder/",
+      "paragraphs": [
+        "The City’s recycling and donation finder lets you search by material or location for places to donate or recycle household items. Check the receiving organization’s current acceptance rules before visiting."
+      ],
+      "paragraphs_es": [
+        "El buscador municipal permite buscar por material o ubicación lugares para donar o reciclar objetos domésticos. Consulte las reglas de aceptación de la organización antes de visitarla."
+      ],
+      "search_en": "donate donation reuse give away usable clothes clothing books household items recycle charity",
+      "search_es": "donar donacion reutilizar regalar ropa libros articulos hogar reciclaje"
+    },
+    {
+      "id": "dead_animal",
+      "title": "Report a dead animal in a street",
+      "title_es": "Reportar un animal muerto en la calle",
+      "agency": "Department of Sanitation",
+      "scope": "311",
+      "reviewed": "2026-12-07",
+      "source": "https://www.phila.gov/services/trash-recycling-city-upkeep/report-a-problem-with-trash-recycling-or-city-upkeep/report-a-dead-animal-in-a-street/",
+      "paragraphs": [
+        "Use the City’s form to report a dead animal in a street. That service does not cover private property or sidewalks. The official page lists separate options for private property and state highways."
+      ],
+      "paragraphs_es": [
+        "Use el formulario municipal para un animal muerto en la calle. Ese servicio no cubre propiedad privada ni aceras. La página oficial enumera otras opciones para propiedad privada y autopistas estatales."
+      ],
+      "search_en": "dead deceased animal cat dog raccoon roadkill carcass body in road street remove",
+      "search_es": "animal muerto gato perro mapache atropellado cadaver en calle retirar"
+    },
+    {
+      "id": "vacant_lot",
+      "title": "Request a vacant lot cleanup",
+      "title_es": "Solicitar limpieza de un lote baldío",
+      "agency": "Community Life Improvement Program (CLIP)",
+      "scope": "311",
+      "reviewed": "2026-12-07",
+      "source": "https://www.phila.gov/services/trash-recycling-city-upkeep/report-a-problem-with-trash-recycling-or-city-upkeep/request-a-vacant-lot-cleanup/",
+      "paragraphs": [
+        "Report a vacant lot with overgrown weeds or accumulated trash through the City’s cleanup page or 311. CLIP inspects the condition and determines the next steps. This chat does not confirm a violation or promise a cleanup date."
+      ],
+      "paragraphs_es": [
+        "Reporte un lote baldío con maleza o basura en la página municipal o al 311. CLIP inspecciona y determina los siguientes pasos. Este chat no confirma una infracción ni promete fecha de limpieza."
+      ],
+      "search_en": "vacant empty abandoned lot overgrown weeds tall grass vegetation trash neglected land cleanup",
+      "search_es": "lote baldio terreno vacio abandonado maleza hierba alta basura limpieza"
+    },
+    {
+      "id": "rats",
+      "title": "Report rats to Vector Control",
+      "title_es": "Reportar ratas a Control de Vectores",
+      "agency": "Department of Public Health — Vector Control",
+      "scope": "referral",
+      "reviewed": "2026-12-07",
+      "source": "https://www.phila.gov/services/mental-physical-health/report-a-health-or-safety-concern/report-rats/",
+      "paragraphs": [
+        "For rats in or around a home or in a public park, contact Vector Control at (215) 685-9000 or use the official page. It lists a different contact for food establishments. The Health Department does not provide a service for mice inside homes."
+      ],
+      "paragraphs_es": [
+        "Para ratas dentro o alrededor de una vivienda o en un parque público, contacte a Control de Vectores al (215) 685-9000 o consulte la página oficial. Hay otro contacto para establecimientos de comida. El departamento no ofrece servicio para ratones dentro de viviendas."
+      ],
+      "search_en": "rats rat infestation rodent burrows vermin in yard house park restaurant mice pest control",
+      "search_es": "ratas infestacion roedores madrigueras patio vivienda parque restaurante ratones plagas"
+    },
+    {
+      "id": "birth_certificate",
+      "title": "Get a birth certificate",
+      "title_es": "Obtener un certificado de nacimiento",
+      "agency": "Pennsylvania Department of Health — Vital Records",
+      "scope": "referral",
+      "reviewed": "2026-12-07",
+      "source": "https://www.phila.gov/services/birth-marriage-life-events/birth-adoption-and-parenting/get-a-birth-certificate/",
+      "paragraphs": [
+        "Birth certificates are handled by Pennsylvania Vital Records. The City’s page links to official ordering and contact options. Complete identity verification and payment on the official service, not in this chat."
+      ],
+      "paragraphs_es": [
+        "Los certificados de nacimiento corresponden a Registros Vitales de Pensilvania. La página municipal enlaza a opciones oficiales de solicitud y contacto. Complete verificación de identidad y pago en el servicio oficial, no en este chat."
+      ],
+      "search_en": "birth certificate birth record replacement copy lost official proof born vital records",
+      "search_es": "certificado acta partida nacimiento copia reemplazo perdido registros vitales"
+    },
+    {
+      "id": "marriage_license",
+      "title": "Apply for a marriage license",
+      "title_es": "Solicitar una licencia de matrimonio",
+      "agency": "Register of Wills — Marriage License Department",
+      "scope": "referral",
+      "reviewed": "2026-12-07",
+      "source": "https://www.phila.gov/services/permits-violations-licenses/get-a-license/get-a-marriage-license/",
+      "paragraphs": [
+        "The Register of Wills handles marriage licenses. Use the official page for application steps, required documents, fees, and visit arrangements. This chat cannot determine eligibility, issue a license, or book a visit."
+      ],
+      "paragraphs_es": [
+        "El Registro de Testamentos tramita licencias de matrimonio. Consulte pasos, documentos, tarifas y atención en la página oficial. Este chat no determina elegibilidad, expide licencias ni reserva visitas."
+      ],
+      "search_en": "marriage wedding marry getting married license application courthouse ceremony permission",
+      "search_es": "matrimonio boda casarse licencia solicitud ceremonia juzgado permiso"
+    },
+    {
+      "id": "marriage_record",
+      "title": "Find or request a marriage record",
+      "title_es": "Buscar o solicitar un registro de matrimonio",
+      "agency": "Register of Wills",
+      "scope": "referral",
+      "reviewed": "2026-12-07",
+      "source": "https://www.phila.gov/services/birth-marriage-life-events/marriage-and-divorce/find-and-request-a-marriage-record/",
+      "paragraphs": [
+        "Use the Register of Wills page to search for a Philadelphia marriage record or request an official copy. A record copy is different from applying for a new marriage license. Check current fees and instructions on the official page."
+      ],
+      "paragraphs_es": [
+        "Use la página del Registro de Testamentos para buscar un registro de matrimonio de Filadelfia o pedir una copia oficial. Una copia es distinta de solicitar una nueva licencia matrimonial. Consulte tarifas e instrucciones oficiales."
+      ],
+      "search_en": "copy certified marriage certificate record proof already married historical wedding records",
+      "search_es": "copia certificada acta certificado matrimonio registro prueba casados boda historica"
+    },
+    {
+      "id": "property_records",
+      "title": "Look up property information",
+      "title_es": "Consultar información de una propiedad",
+      "agency": "Office of Property Assessment",
+      "scope": "referral",
+      "reviewed": "2026-12-07",
+      "source": "https://www.phila.gov/services/property-lots-housing/find-property-information/",
+      "paragraphs": [
+        "The City’s property information page links to Property Search for assessed value, building details, size, and sales history. Enter the property information on that official site; this chat does not retrieve a private account or determine a tax assessment."
+      ],
+      "paragraphs_es": [
+        "La página municipal enlaza a Property Search para valoración, detalles del edificio, tamaño e historial de ventas. Ingrese los datos en el sitio oficial; este chat no consulta cuentas privadas ni determina valoraciones."
+      ],
+      "search_en": "property records owner ownership assessed value assessment building square footage sales history house sold information",
+      "search_es": "registros propiedad dueno propietario valoracion inmueble edificio superficie historial ventas casa"
+    },
+    {
+      "id": "property_maintenance",
+      "title": "Get help reporting property maintenance problems",
+      "title_es": "Reportar problemas de mantenimiento de una vivienda",
+      "agency": "Philly311 / Department of Licenses and Inspections",
+      "scope": "311",
+      "reviewed": "2026-12-07",
+      "source": "https://www.phila.gov/departments/department-of-public-health/in-your-home-or-community/",
+      "paragraphs": [
+        "For structural or plumbing conditions such as a leaking roof, cracked wall, or missing windows, the City directs residents to Philly311. The Health Department does not conduct mold inspections. Describe the property condition to 311; this chat cannot inspect a building or diagnose health effects."
+      ],
+      "paragraphs_es": [
+        "Para condiciones estructurales o de plomería como techo con filtraciones, pared agrietada o ventanas faltantes, la Ciudad indica contactar a Philly311. Salud Pública no inspecciona moho. Describa la condición al 311; este chat no inspecciona ni diagnostica efectos de salud."
+      ],
+      "search_en": "rental apartment landlord broken plumbing leaking roof cracked wall missing window damp mold maintenance housing repair complaint",
+      "search_es": "vivienda apartamento casero plomeria techo goteras pared agrietada ventana humedad moho mantenimiento reparacion"
+    },
+    {
+      "id": "industrial_noise",
+      "title": "Find the right contact for commercial noise or air pollution",
+      "title_es": "Consultar por ruido comercial o contaminación del aire",
+      "agency": "Department of Public Health — Air Management Services",
+      "scope": "referral",
+      "reviewed": "2026-12-07",
+      "source": "https://www.phila.gov/services/mental-physical-health/report-a-health-or-safety-concern/report-air-and-noise-pollution/",
+      "paragraphs": [
+        "Air Management Services handles concerns about air and noise pollution from commercial and industrial sources. The official page explains reporting contacts and which noise complaints belong elsewhere. This chat does not measure pollution or determine a violation."
+      ],
+      "paragraphs_es": [
+        "Air Management Services atiende contaminación del aire y ruido de fuentes comerciales e industriales. La página oficial explica contactos y qué quejas corresponden a otras oficinas. Este chat no mide contaminación ni determina infracciones."
+      ],
+      "search_en": "factory business industrial commercial noise loud machinery vibration dust smoke odor pollution nuisance construction",
+      "search_es": "fabrica negocio industrial comercial ruido maquinaria vibracion polvo humo olor contaminacion construccion"
+    },
+    {
+      "id": "household_light",
+      "title": "A light inside a home",
+      "title_es": "Una luz dentro de una vivienda",
+      "agency": "Philly311 property-condition guidance",
+      "scope": "referral",
+      "reviewed": "2026-12-07",
+      "source": "https://www.phila.gov/departments/department-of-public-health/in-your-home-or-community/",
+      "paragraphs": [
+        "This chat covers public lighting and cannot diagnose or repair a household fixture. If you mean a rental-property maintenance condition, describe the condition to 311 or use the official property guidance below."
+      ],
+      "paragraphs_es": [
+        "Este chat cubre alumbrado público y no diagnostica ni repara luces domésticas. Para condiciones de mantenimiento de una vivienda alquilada, describa el problema al 311 o use la orientación oficial."
+      ],
+      "search_en": "indoor light household fixture",
+      "search_es": "luz interior vivienda",
+      "searchable": false
+    }
+  ]
+}

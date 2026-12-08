@@ -1,0 +1,76 @@
+PHILLY 311 CHAT — INSTRUCTOR RUN INSTRUCTIONS
+Prepared December 7, 2026
+
+WHAT TO SUBMIT
+This folder contains the functioning application source, the submission record
+(design, evidence, AI use, and consequential decisions), the eight-test Word log,
+a source inventory and knowledge snapshot, and verification evidence.
+
+ACCESS
+This is a local web application, not a Custom GPT. No public deployment or public
+share URL is supplied. http://localhost:3110 works only on the computer running
+this app. Upload the ZIP to the course submission system or share that ZIP through
+a course-approved file service; the instructor extracts and runs it locally.
+
+QUICK RUN — NO KEY AND NO OPTIONAL PACKAGES
+1. Extract the ZIP completely. Python 3.10+ is required; macOS is the validated
+   platform. Python 3.13 is recommended if installing the optional local model.
+2. Open a terminal in the “Philly311 Chat App” folder.
+3. Run: python3 run_no_key.py --open-browser
+4. Open http://localhost:3110 if a browser does not open. Click “Philly 311 Chat”
+   to open the initially closed widget.
+5. Keep the terminal open. Stop the app with Control-C.
+If port 3110 is occupied, use: python3 run_no_key.py --port 3111 --open-browser
+and visit http://localhost:3111 instead.
+The no-key entry point clears optional hosted-AI settings for its own process;
+it does not change saved credentials or global system settings.
+
+FULL LOCAL MEANING-BASED SEARCH — OPTIONAL
+The ZIP intentionally excludes .venv and .local-search (about 1.6 GB combined on
+the development computer). Those folders are machine-specific dependencies.
+On macOS, open “Set Up Local Search.command” in the app folder. If the launcher
+cannot be used, run these commands in that folder using Python 3.13:
+  python3.13 -m venv .venv
+  .venv/bin/python -m pip install -r requirements-local-search.txt
+  .venv/bin/python scripts/setup_local_search.py
+Then run:
+  .venv/bin/python run_no_key.py --open-browser
+Setup downloads a pinned public model and packages; no API key or paid inference
+service is required. Wait for background model loading. Check /api/health:
+local_search.model_ready must be true for model-based evaluation results to apply.
+If setup fails, the basic app continues to work using keyword search. Do not
+bypass certificate verification. Model package compatibility on other Python
+versions or operating systems has not been established by this submission.
+
+INTERNET AND PRIVACY
+Prepared FAQs and keyword matching work locally. Address lookup sends the typed
+address to the U.S. Census geocoder. Collection/district/closure lookups send
+coordinates or query parameters to public City-hosted ArcGIS services. Official
+links and initial model installation require internet. Use a public test address,
+such as 1400 John F Kennedy Blvd, for classroom demonstrations.
+Local model inference sends no question to a hosted AI service. Optional OpenAI
+features remain off through run_no_key.py. Report preparation does not submit a
+City request; tracking demonstrations are fictional.
+
+TRY THE SOLUTION
+- “What services can 311 help with?”
+- “Someone spray painted my house.”
+- “When is my trash pickup?” Then enter and confirm a public address; the
+  original question should continue automatically.
+- “The light is broken.” Choose “A light inside a home,” scroll up, and choose
+  another option. The earlier card should continue its own original question.
+- “Where is my polling place?” Expect an official referral, not an assignment.
+- “Tree fell down and is blocking my street.” Expect priority emergency guidance.
+
+REPRODUCE CHECKS
+From the app folder:
+  python3 -m unittest discover -s tests -q
+  node tests/client_address_flow.cjs
+Node.js is needed only for the client scenario script, not to run the app.
+For model-based synthetic evaluation after model installation:
+  .venv/bin/python scripts/evaluate_routing.py --model
+Without --model the evaluation uses keyword search and can produce different
+results. The 30 examples are synthetic development checks, not independent
+resident testing. Source link reachability can be refreshed with:
+  python3 audit_sources.py
+That command updates source_health.json; reachability is not a factual review.

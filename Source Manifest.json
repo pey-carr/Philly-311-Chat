@@ -1,0 +1,225 @@
+{
+  "purpose": "Identify the packaged code and evidence snapshot; excludes model weights, virtual environments, credentials, caches, and private chat transcripts.",
+  "files": [
+    {
+      "path": "Philly311 Chat App/.gitignore",
+      "sha256": "54a47b58aac71057e09e03a8cb7dc10cdeb49a232221439e8d7467bb85da4493",
+      "bytes": 57
+    },
+    {
+      "path": "Philly311 Chat App/PROJECT_STATUS.json",
+      "sha256": "a661aa1b6efa7e4c9560b547be77042868765a0c2844f82e0b6d3d6298c809c2",
+      "bytes": 6060
+    },
+    {
+      "path": "Philly311 Chat App/README.md",
+      "sha256": "6982e8391340239e9d8b2d970a599587a451a521e62fbe7f6e9b4c4fe6bd4f29",
+      "bytes": 40118
+    },
+    {
+      "path": "Philly311 Chat App/Set Up Local Search.command",
+      "sha256": "4d56b614ea62a33c42ce9dc670e185e91e92a09606346c48b7289d4557309955",
+      "bytes": 661
+    },
+    {
+      "path": "Philly311 Chat App/Start Philly 311 Chat.command",
+      "sha256": "95904b8d5cd42839795591386c31b3a72ef39e2ab0ae7a5b3c437166fbc0ff32",
+      "bytes": 520
+    },
+    {
+      "path": "Philly311 Chat App/assistant_features.py",
+      "sha256": "6fb035cdd461e6e1a3906c552d6fbf0c7ef0eb717dc3094ce8d798381eceec9c",
+      "bytes": 11329
+    },
+    {
+      "path": "Philly311 Chat App/audit_sources.py",
+      "sha256": "3c962fd25d878c038602e5c33f0c89fd841e5d9eeecd9c079e687e2ebb3ed0d8",
+      "bytes": 2500
+    },
+    {
+      "path": "Philly311 Chat App/behavior.py",
+      "sha256": "126ccf9549e96030857ed6af970b9e5d8b7d49fb43dd751816fcad6b77f04d7e",
+      "bytes": 8728
+    },
+    {
+      "path": "Philly311 Chat App/closures.py",
+      "sha256": "7d4903a45087af447c6f8139729c30b2ebec73bdbcfb1585ac229d5b5f572d4e",
+      "bytes": 10152
+    },
+    {
+      "path": "Philly311 Chat App/faqs.json",
+      "sha256": "ed4f87dd1b5dab46cee51040461cd4872d3e382e5b787a7a6f561e29ff41767e",
+      "bytes": 24655
+    },
+    {
+      "path": "Philly311 Chat App/intent_matching.py",
+      "sha256": "115ee889c0833edf6b98dac0b4c067939358d6ac0c5d8e7fa4d78edb70c0ee25",
+      "bytes": 12739
+    },
+    {
+      "path": "Philly311 Chat App/local_search.py",
+      "sha256": "c1b812cab27307fb71ac290a3a4f272ca3fb656105f1ebf389891d1bb877a76c",
+      "bytes": 11825
+    },
+    {
+      "path": "Philly311 Chat App/local_search_config.py",
+      "sha256": "d0fa9be285f8a4b9b1373acf0bc189023c670825b0b4d9d21df46f28fb83c1f7",
+      "bytes": 326
+    },
+    {
+      "path": "Philly311 Chat App/localization.py",
+      "sha256": "290acdd77d233a8276cd883ed160ab7dbd308d0a1f04c0ebab2e8965f4973bc2",
+      "bytes": 15436
+    },
+    {
+      "path": "Philly311 Chat App/operations.py",
+      "sha256": "38bbe38bae894b5badc56d6b3d964f06cd4239a4c3bc8bb2841f7dc7a1ff206d",
+      "bytes": 2388
+    },
+    {
+      "path": "Philly311 Chat App/requirements-local-search.txt",
+      "sha256": "a275a61e4769cf8615fb3d58730374e5c4d57fe665c98bffc549551f6d54d0f0",
+      "bytes": 110
+    },
+    {
+      "path": "Philly311 Chat App/routing_evaluation_report.json",
+      "sha256": "5101d4722835f9b684d13cd73e0548da1a4540df519385008c020d9195b998f7",
+      "bytes": 6764
+    },
+    {
+      "path": "Philly311 Chat App/run_no_key.py",
+      "sha256": "f5428fa503719e2c9d63ec9f4a1e89cb238c970f68ec67175a2d8795dc18d3cd",
+      "bytes": 225
+    },
+    {
+      "path": "Philly311 Chat App/scripts/evaluate_routing.py",
+      "sha256": "d7537016c31aa4bd68fca2b8248ef49f3daeaa87157757ad8ac6ff5f1d1bb95a",
+      "bytes": 1380
+    },
+    {
+      "path": "Philly311 Chat App/scripts/setup_local_search.py",
+      "sha256": "9df53352ef9aad6be75096655e2b63326bf1ac4842ac092ead4b0ff9fc30e830",
+      "bytes": 1316
+    },
+    {
+      "path": "Philly311 Chat App/server.py",
+      "sha256": "5e6459dd47fe0e2c33974f87e073d1192c1d85f55e68eea1f43b35eddc0ebf6c",
+      "bytes": 34488
+    },
+    {
+      "path": "Philly311 Chat App/service_catalog.py",
+      "sha256": "14db9fa553ecd98a69addfe8e17002b1fcbd4b52a9e3ab1dc5001847e0103e03",
+      "bytes": 1026
+    },
+    {
+      "path": "Philly311 Chat App/service_directory.json",
+      "sha256": "4f4db85b83cd6be8806d65175ab361577180d230cc08844938faa21c185362ff",
+      "bytes": 17612
+    },
+    {
+      "path": "Philly311 Chat App/source_health.json",
+      "sha256": "3e2fa975521c9062efc7a1df625de51fd55fce6bb99457e98a85d93cf6e29254",
+      "bytes": 4570
+    },
+    {
+      "path": "Philly311 Chat App/static/app.js",
+      "sha256": "5cad426fbb435c4458b700f6bc83baa9a95bb350195c94b91ca70e19bf5610ea",
+      "bytes": 30071
+    },
+    {
+      "path": "Philly311 Chat App/static/features.js",
+      "sha256": "c2900a2c553d8a21394e1462be4038c28e2ff11e38e4cb4e231ceee5fcaa4988",
+      "bytes": 34673
+    },
+    {
+      "path": "Philly311 Chat App/static/index.html",
+      "sha256": "8ac09b82e05b0fe743f4036a7661f2c2d7bb3788b1a5fadfc75a5862a5ede92c",
+      "bytes": 12912
+    },
+    {
+      "path": "Philly311 Chat App/static/photo-privacy.js",
+      "sha256": "202ef5c1f9547d024f55693a70983c78be5756ca172d3476d6c3447529124f71",
+      "bytes": 7912
+    },
+    {
+      "path": "Philly311 Chat App/static/styles.css",
+      "sha256": "054f194585c8f1ae5e25331fd0a58ead67f25b284bf1cf7b0dfe2b65ea270c95",
+      "bytes": 22725
+    },
+    {
+      "path": "Philly311 Chat App/tests/client_address_flow.cjs",
+      "sha256": "9f571a4eed0b88ac0769e250d5f2265952465b94768481cc4659e45afbe3380b",
+      "bytes": 18896
+    },
+    {
+      "path": "Philly311 Chat App/tests/routing_evaluation.json",
+      "sha256": "c8e821c7e3ea1714be62c73f73503598d0acf87643716472f2bf662ccf5124e3",
+      "bytes": 1768
+    },
+    {
+      "path": "Philly311 Chat App/tests/test_app.py",
+      "sha256": "710d62d6c9df3df8260e19bc27011faac14ddcd591af7e3029eaa5964a7a37bc",
+      "bytes": 8742
+    },
+    {
+      "path": "Philly311 Chat App/tests/test_behavior.py",
+      "sha256": "368640156d896ffb14b62f9a3438d0260172c05fa29ccaffd45c0d866d9aba84",
+      "bytes": 4963
+    },
+    {
+      "path": "Philly311 Chat App/tests/test_closures.py",
+      "sha256": "1b024f0d2bacd3c8cd4eb72d994d96a89e89c60a8d6f2ac3361f6b3dd1ddd309",
+      "bytes": 7717
+    },
+    {
+      "path": "Philly311 Chat App/tests/test_features.py",
+      "sha256": "1ddab7ca6ac0c40637b896887fd54446a8518482e15c1b196cfe87b2ae219c97",
+      "bytes": 4884
+    },
+    {
+      "path": "Philly311 Chat App/tests/test_graffiti_matching.py",
+      "sha256": "7e369a65c2945679b044f01f7f5de3675e65c656c741497f929463e1ea07d305",
+      "bytes": 2896
+    },
+    {
+      "path": "Philly311 Chat App/tests/test_local_search.py",
+      "sha256": "af8e93c3430a339dabdac642aed69928adbae5a5bbbcdda86d836ac9259bbd72",
+      "bytes": 2954
+    },
+    {
+      "path": "Philly311 Chat App/tests/test_phrase_variations.py",
+      "sha256": "313fcf028daa877ad331e92aa57457d15289fe314fa6efd0941069d3d740019d",
+      "bytes": 9944
+    },
+    {
+      "path": "Philly311 Chat App/tests/test_safeguards.py",
+      "sha256": "f3d4120fd0c2226de96ce646884f94d6d55462bd384766a562cb1f70c62c53b9",
+      "bytes": 5047
+    },
+    {
+      "path": "Philly311 Chat App/tests/test_service_overview.py",
+      "sha256": "f6420721bcd52d9134d0ec07e54c4e748bf8580055322979fc801742cc8a8226",
+      "bytes": 3393
+    },
+    {
+      "path": "Philly311 Chat App/tests/test_suggestion_scope.py",
+      "sha256": "cd15046a81674813a0111f26326681ba52a3d573530243b467623f99a6666711",
+      "bytes": 2764
+    },
+    {
+      "path": "Philly311 Chat App/tests/test_top_five.py",
+      "sha256": "30169baf7cd44ece3ac7b7bd8a835bbc21238ca8e93fd390c3ffa9a1eae0f219",
+      "bytes": 4097
+    },
+    {
+      "path": "Philly311 Chat App/tests/test_trees.py",
+      "sha256": "3e10b440dc391dea32323031dde6e5386c63268f0c6e3155e235ca86baa4c7ce",
+      "bytes": 4876
+    },
+    {
+      "path": "Philly311 Chat App/trees.py",
+      "sha256": "c215a76c0eef2f89a0f55140aa7fb5b1f7d3cd7d9d927bb47d40e00c0e194383",
+      "bytes": 2724
+    }
+  ]
+}

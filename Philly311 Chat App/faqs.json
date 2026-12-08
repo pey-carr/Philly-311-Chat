@@ -1,0 +1,562 @@
+[
+  {
+    "id": "collection",
+    "title": "Your regular collection days",
+    "paragraphs": [
+      "Eligible homes receive weekly trash and recycling service. The assigned collection day is address-based, and City-observed holidays can shift it. Use the official collection lookup for holiday information.",
+      "These are regular days from the City’s published collection-area map, not a live pickup forecast or a guarantee of City collection eligibility. The address match estimates a location along a street; it does not verify a particular property.",
+      "Holiday changes, service disruptions, and seasonal changes to additional trash collection may affect your schedule. Confirm this week’s schedule on the official City lookup below."
+    ],
+    "sources": [
+      {
+        "title": "Check the City’s collection lookup",
+        "url": "https://www.phila.gov/services/trash-recycling-city-upkeep/find-your-trash-and-recycling-collection-day/"
+      },
+      {
+        "title": "City of Philadelphia: Top 5 Questions People Ask Philly311 (September 10, 2026)",
+        "url": "https://www.phila.gov/2026-09-10-top-5-questions-people-ask-philly311/"
+      }
+    ],
+    "suggestions": [
+      "What about holiday collection?",
+      "My trash was not picked up",
+      "What is my sanitation district?"
+    ],
+    "reviewed": "2026-11-27"
+  },
+  {
+    "id": "sanitation",
+    "title": "Your sanitation district",
+    "paragraphs": [
+      "The district comes from the City’s published sanitation collection boundaries. A district identifies a service area; it does not confirm that a particular property is eligible for municipal collection."
+    ],
+    "sources": [
+      {
+        "title": "City collection information",
+        "url": "https://www.phila.gov/services/trash-recycling-city-upkeep/find-your-trash-and-recycling-collection-day/"
+      }
+    ],
+    "suggestions": [
+      "When is my trash day?",
+      "My trash was not picked up"
+    ]
+  },
+  {
+    "id": "police",
+    "title": "Your published police district",
+    "paragraphs": [
+      "Your police district can help with incident information and local community meetings. Use the Police Department’s Districts and Divisions map to find the district for a home or another address.",
+      "This lookup uses the matched address location and the City’s published police district boundary layer. It is for finding a district, not reporting an emergency. Call 911 for immediate danger."
+    ],
+    "sources": [
+      {
+        "title": "PPD Districts and Divisions map (linked by the City FAQ)",
+        "url": "https://www.phillypolice.com/district/district-gis/"
+      },
+      {
+        "title": "Philadelphia Police Department",
+        "url": "https://www.phillypolice.com/"
+      },
+      {
+        "title": "City of Philadelphia: Top 5 Questions People Ask Philly311 (September 10, 2026)",
+        "url": "https://www.phila.gov/2026-09-10-top-5-questions-people-ask-philly311/"
+      }
+    ],
+    "suggestions": [
+      "How do I contact 311?"
+    ],
+    "reviewed": "2026-11-27"
+  },
+  {
+    "id": "missed",
+    "title": "Report a missed trash or recycling pickup",
+    "paragraphs": [
+      "Collections take place throughout the day. The City says to report a missed pickup after 7 p.m. on your scheduled collection day, after checking that items were set out correctly.",
+      "Use the City’s missed-pickup form below or call 311. Include the exact location and whether trash, recycling, or both were missed."
+    ],
+    "sources": [
+      {
+        "title": "Report a missed collection",
+        "url": "https://www.phila.gov/services/trash-recycling-city-upkeep/report-a-problem-with-trash-recycling-or-city-upkeep/report-missed-trash-or-recycling-pickup/"
+      }
+    ],
+    "suggestions": [
+      "When is my trash day?",
+      "How do I track a request?"
+    ]
+  },
+  {
+    "id": "holiday",
+    "title": "Check holiday collection changes",
+    "paragraphs": [
+      "City-observed holidays can change the regular collection schedule. This prototype does not calculate your next pickup date or verify live disruptions.",
+      "Use the City’s collection lookup and holiday information for the current week. If your area has an additional trash day, check the City’s current instructions for that service too."
+    ],
+    "sources": [
+      {
+        "title": "Current collection and holiday information",
+        "url": "https://www.phila.gov/services/trash-recycling-city-upkeep/find-your-trash-and-recycling-collection-day/"
+      }
+    ],
+    "suggestions": [
+      "When is my trash day?"
+    ]
+  },
+  {
+    "id": "pothole",
+    "title": "Report a pothole or street damage",
+    "paragraphs": [
+      "Report street damage through the City’s online form or by calling 311. Include the exact location, a description of the hole’s size and shape, and a photo if you can safely take one.",
+      "The City’s street-damage page explains how different defects are handled. This chatbot can guide you to the form; it does not submit a report."
+    ],
+    "sources": [
+      {
+        "title": "Report street damage",
+        "url": "https://www.phila.gov/services/streets-sidewalks-alleys/report-a-problem-on-a-city-street-sidewalk-or-alley/report-a-pothole-or-other-street-damage/"
+      }
+    ],
+    "suggestions": [
+      "How do I track a request?"
+    ]
+  },
+  {
+    "id": "graffiti",
+    "title": "Request graffiti removal",
+    "paragraphs": [
+      "You can report graffiti through Philly311. Include the closest street address, a clear description of where the graffiti is located, and a photo if available.",
+      "Open the official reporting page below to submit your request. This chatbot does not submit it for you."
+    ],
+    "sources": [
+      {
+        "title": "Submit a request with Philly311",
+        "url": "https://www.phila.gov/services/trash-recycling-city-upkeep/report-a-problem-with-trash-recycling-or-city-upkeep/submit-a-service-request-with-311/"
+      }
+    ],
+    "suggestions": [
+      "How do I track a request?"
+    ]
+  },
+  {
+    "id": "dumping",
+    "title": "Report illegal dumping",
+    "paragraphs": [
+      "If you see dumping happening now, the City instructs you to call 911 and not confront the people involved.",
+      "For dumping that has already happened, use the City’s reporting form or call 311. Include the location, materials dumped, and any safely observed details about the people or vehicles involved."
+    ],
+    "sources": [
+      {
+        "title": "City instructions for illegal dumping",
+        "url": "https://www.phila.gov/services/trash-recycling-city-upkeep/report-a-problem-with-trash-recycling-or-city-upkeep/report-illegal-dumping/"
+      }
+    ],
+    "suggestions": [
+      "How do I track a request?"
+    ]
+  },
+  {
+    "id": "vehicle",
+    "title": "Report an abandoned vehicle",
+    "paragraphs": [
+      "Use Philly311’s online form or call 311. Gather the exact location, vehicle condition, make and model, color, body style, and license plate number and state if available.",
+      "The Police Department determines whether a vehicle is classified as abandoned. This chatbot cannot make that determination or promise a removal date."
+    ],
+    "sources": [
+      {
+        "title": "Report an abandoned vehicle",
+        "url": "https://www.phila.gov/services/streets-sidewalks-alleys/report-a-problem-on-a-city-street-sidewalk-or-alley/report-an-abandoned-vehicle/"
+      }
+    ],
+    "suggestions": [
+      "What is my police district?",
+      "How do I track a request?"
+    ]
+  },
+  {
+    "id": "tracking",
+    "title": "Track or follow up on a 311 request",
+    "paragraphs": [
+      "Use the official 311 service request tracker to check a request. Keep the service request number you received when submitting it.",
+      "If a request is past its expected action timeframe, contact 311 about escalation. If a closed request still needs attention, contact 311 with its request number. This prototype cannot access your case or its live status."
+    ],
+    "sources": [
+      {
+        "title": "Open the official request tracker",
+        "url": "https://www.phila.gov/services/property-lots-housing/track-a-service-request-with-311/"
+      },
+      {
+        "title": "How Philly311 handles requests",
+        "url": "https://www.phila.gov/departments/philly311/our-process/"
+      }
+    ],
+    "suggestions": [
+      "How do I contact 311?"
+    ]
+  },
+  {
+    "id": "bulk",
+    "title": "Find current bulky-item collection instructions",
+    "paragraphs": [
+      "Bulky items may have different collection instructions than regular household trash. Use the City’s current bulky-item scheduling page for eligibility, accepted items, and appointment information.",
+      "I haven’t verified the current rules for your specific item, so check that page before putting furniture or a mattress out."
+    ],
+    "sources": [
+      {
+        "title": "Schedule bulky household item collection",
+        "url": "https://www.phila.gov/services/trash-recycling-city-upkeep/schedule-trash-collection-for-bulky-household-items/"
+      }
+    ],
+    "suggestions": [
+      "When is my trash day?"
+    ]
+  },
+  {
+    "id": "contact",
+    "title": "Talk with Philly311",
+    "paragraphs": [
+      "Call 311 within Philadelphia, or 215-686-8686 from outside the city. The City currently lists phone hours as weekdays, 8 a.m. to 8 p.m.",
+      "The official City page also links to online and mobile reporting and lists email contact information. For an emergency, call 911."
+    ],
+    "sources": [
+      {
+        "title": "Philly311 contact options",
+        "url": "https://www.phila.gov/services/trash-recycling-city-upkeep/report-a-problem-with-trash-recycling-or-city-upkeep/submit-a-service-request-with-311/"
+      }
+    ]
+  },
+  {
+    "id": "report",
+    "title": "Submit an official service request",
+    "paragraphs": [
+      "Use the City’s 311 reporting page below. Include a precise location, clear details, and photos when useful. Philly311 routes requests to the responsible department.",
+      "This is an unofficial information prototype. You must finish submitting your request through an official City channel."
+    ],
+    "sources": [
+      {
+        "title": "Open official 311 reporting",
+        "url": "https://www.phila.gov/services/trash-recycling-city-upkeep/report-a-problem-with-trash-recycling-or-city-upkeep/submit-a-service-request-with-311/"
+      }
+    ],
+    "suggestions": [
+      "How do I track a request?"
+    ]
+  },
+  {
+    "id": "polling",
+    "title": "Find your official polling place",
+    "referral": {
+      "agency": "Philadelphia City Commissioners",
+      "label": "Find my polling place on Atlas",
+      "url": "https://atlas.phila.gov/voting"
+    },
+    "paragraphs": [
+      "Polling-place assignments are handled by election officials. Open Philadelphia’s official Atlas voting lookup below and enter your home address to check your assigned polling place.",
+      "You can also use Pennsylvania’s official polling-place finder. Confirm your location with the official lookup before an election; this chatbot does not determine your voting assignment or automatically send your selected address to these sites."
+    ],
+    "sources": [
+      {
+        "title": "Philadelphia City Commissioners: voting resources",
+        "url": "https://vote.phila.gov/"
+      },
+      {
+        "title": "Pennsylvania official polling-place finder",
+        "url": "https://www.pa.gov/services/vote/find-your-local-polling-place"
+      }
+    ],
+    "suggest_in_chat": false
+  },
+  {
+    "id": "elections",
+    "title": "Go to official voting and election resources",
+    "referral": {
+      "agency": "Philadelphia City Commissioners",
+      "label": "Open Philadelphia voting resources",
+      "url": "https://vote.phila.gov/"
+    },
+    "paragraphs": [
+      "For voter registration, mail ballots, election dates, and election results, use the Philadelphia City Commissioners’ official website. It links to the appropriate election services.",
+      "Use the current official instructions for your specific question. This prototype does not verify voter registration, determine eligibility, submit election forms, or calculate election deadlines."
+    ],
+    "sources": [
+      {
+        "title": "Philadelphia City Commissioners",
+        "url": "https://vote.phila.gov/"
+      }
+    ],
+    "suggest_in_chat": false
+  },
+  {
+    "id": "closures",
+    "title": "Nearby published closure permits",
+    "paragraphs": [
+      "These are City-published permit records, not confirmation that a street is physically blocked right now. Unplanned incidents and some event restrictions may be missing. Check posted signs and the City’s current notices.",
+      "Each search and refresh requests the latest published feed. The checked time shows when this app retrieved it; the source update time shows when the layer was last edited. The two may differ. Use the date controls below to change the search window."
+    ],
+    "sources": [
+      {
+        "title": "Check StreetSmartPHL / PermitPHL",
+        "url": "https://streetsmartphl.phila.gov/"
+      },
+      {
+        "title": "City closure-permit data",
+        "url": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/StreetSmartPHL/FeatureServer/1"
+      },
+      {
+        "title": "City street names and segments",
+        "url": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Street_Centerline/FeatureServer/0"
+      },
+      {
+        "title": "City street closures and event guidance",
+        "url": "https://www.phila.gov/services/streets-sidewalks-alleys/street-closures/"
+      }
+    ],
+    "suggestions": [
+      "Are there road closures near me tomorrow?",
+      "Are there street closures near me this week?"
+    ]
+  },
+  {
+    "id": "streetlight",
+    "title": "Report a streetlight outage",
+    "paragraphs": [
+      "Report a streetlight outage through the official 311 reporting page. Include the nearest street address or intersection and, if safely visible, the pole number.",
+      "Use Prepare a report to organize the details. Review the summary and finish submission through an official City channel."
+    ],
+    "sources": [
+      {
+        "title": "Official 311 reporting",
+        "url": "https://www.phila.gov/services/trash-recycling-city-upkeep/report-a-problem-with-trash-recycling-or-city-upkeep/submit-a-service-request-with-311/"
+      }
+    ]
+  },
+  {
+    "id": "transit",
+    "title": "Find transit help from SEPTA",
+    "paragraphs": [
+      "For transit service, travel questions, and customer assistance, visit SEPTA’s official website. This chatbot does not check live arrivals or file transit complaints."
+    ],
+    "referral": {
+      "agency": "SEPTA",
+      "label": "Open official website",
+      "url": "https://www.septa.org/customer-service"
+    },
+    "sources": [
+      {
+        "title": "SEPTA",
+        "url": "https://www.septa.org/customer-service"
+      }
+    ],
+    "suggest_in_chat": false
+  },
+  {
+    "id": "parking",
+    "title": "Find official parking-ticket help",
+    "paragraphs": [
+      "For parking tickets, use the Philadelphia Parking Authority’s official ticket page. Follow its current instructions for your situation. Do not enter payment details or ticket numbers in this chat."
+    ],
+    "referral": {
+      "agency": "Philadelphia Parking Authority",
+      "label": "Open official website",
+      "url": "https://philapark.org/violations/"
+    },
+    "sources": [
+      {
+        "title": "Philadelphia Parking Authority",
+        "url": "https://philapark.org/violations/"
+      }
+    ],
+    "suggest_in_chat": false
+  },
+  {
+    "id": "waterbill",
+    "title": "Find official water-billing help",
+    "paragraphs": [
+      "Use the City’s water-billing page for payment options and customer assistance. Do not enter account, bank, or card information in this chat."
+    ],
+    "referral": {
+      "agency": "Water Revenue Bureau",
+      "label": "Open official website",
+      "url": "https://www.phila.gov/services/water-gas-utilities/pay-or-dispute-a-water-bill/pay-a-water-bill/"
+    },
+    "sources": [
+      {
+        "title": "Water Revenue Bureau",
+        "url": "https://www.phila.gov/services/water-gas-utilities/pay-or-dispute-a-water-bill/pay-a-water-bill/"
+      }
+    ],
+    "suggest_in_chat": false
+  },
+  {
+    "id": "language",
+    "title": "Ask for an interpreter",
+    "paragraphs": [
+      "For help with City services in another language, call 311 and request an interpreter. The City’s Language Access Philly page explains the available language services."
+    ],
+    "referral": {
+      "agency": "Language Access Philly",
+      "label": "Open official website",
+      "url": "https://www.phila.gov/programs/language-access-philly/"
+    },
+    "sources": [
+      {
+        "title": "Language Access Philly",
+        "url": "https://www.phila.gov/programs/language-access-philly/"
+      }
+    ]
+  },
+  {
+    "id": "li_offices",
+    "title": "Contact an L&I district office",
+    "paragraphs": [
+      "L&I district offices can explain violations and permits and help with eCLIPSE. Inspection, Safety, and Compliance (ISC) handles construction and permitting; Quality of Life (QOL) handles property and fire-code enforcement, business compliance, nuisance properties, and vacant properties.",
+      "Use the official office directory for locations and phone numbers. District offices cannot accept applications or payments. This chat does not assign an L&I office based on your address."
+    ],
+    "sources": [
+      {
+        "title": "L&I district office locations and contacts",
+        "url": "https://www.phila.gov/departments/department-of-licenses-and-inspections/about/contact-us/#district-office-locations"
+      },
+      {
+        "title": "City of Philadelphia: Top 5 Questions People Ask Philly311 (September 10, 2026)",
+        "url": "https://www.phila.gov/2026-09-10-top-5-questions-people-ask-philly311/"
+      }
+    ],
+    "suggestions": [
+      "How do I get or renew a Rental License?",
+      "How do I make an appointment with the Permit and License Center?"
+    ],
+    "reviewed": "2026-11-27"
+  },
+  {
+    "id": "rental_license",
+    "title": "Get or renew a Rental License",
+    "paragraphs": [
+      "To rent out residential space in Philadelphia, you need a Rental License. Apply or renew using eCLIPSE, or arrange an in-person visit to the Permit and License Center.",
+      "An application involves fees and supporting documents. Check the official Rental License page for the requirements and fees that apply to your property. This chat cannot issue or renew a license or take payment."
+    ],
+    "sources": [
+      {
+        "title": "Official Rental License application and renewal guidance",
+        "url": "https://www.phila.gov/services/permits-violations-licenses/get-a-license/business-licenses/rental-and-property/get-a-rental-license/"
+      },
+      {
+        "title": "Arrange a Permit and License Center appointment",
+        "url": "https://www.phila.gov/services/permits-violations-licenses/make-an-appointment-with-the-permit-and-license-center/"
+      },
+      {
+        "title": "City of Philadelphia: Top 5 Questions People Ask Philly311 (September 10, 2026)",
+        "url": "https://www.phila.gov/2026-09-10-top-5-questions-people-ask-philly311/"
+      }
+    ],
+    "suggestions": [
+      "How do I make an appointment with the Permit and License Center?",
+      "How do I contact L&I district offices?"
+    ],
+    "reviewed": "2026-11-27"
+  },
+  {
+    "id": "permit_appointment",
+    "title": "Book a Permit and License Center appointment",
+    "paragraphs": [
+      "The Permit and License Center handles permit and license applications, renewals, and some appeals. Service is by appointment; available visit types depend on what you need.",
+      "Choose an appointment within the next 14 days through QLESS, linked from the City appointment page, or call 311. Virtual and in-person options are offered for different services. Use the City page to select the appropriate type; this chat cannot reserve a time."
+    ],
+    "sources": [
+      {
+        "title": "Official appointment instructions and QLESS booking link",
+        "url": "https://www.phila.gov/services/permits-violations-licenses/make-an-appointment-with-the-permit-and-license-center/"
+      },
+      {
+        "title": "City of Philadelphia: Top 5 Questions People Ask Philly311 (September 10, 2026)",
+        "url": "https://www.phila.gov/2026-09-10-top-5-questions-people-ask-philly311/"
+      }
+    ],
+    "suggestions": [
+      "How do I get or renew a Rental License?",
+      "How do I contact L&I district offices?"
+    ],
+    "reviewed": "2026-11-27"
+  },
+  {
+    "id": "services",
+    "title": "What Philly311 can help with",
+    "reviewed": "2026-12-07",
+    "paragraphs": [
+      "Philly311 helps with non-emergency City questions, reporting neighborhood problems, requesting City services, and finding the right department. Examples include missed trash pickups, potholes, graffiti, and information about permits or licenses.",
+      "Call 311 within Philadelphia or (215) 686-8686 from outside the city. Phone hours are Monday–Friday, 8 a.m.–8 p.m. You can also use the official Philly311 website and mobile app. Ask for an interpreter if needed.",
+      "For emergencies, call 911. This chatbot offers guidance and report drafts; it does not submit City requests."
+    ],
+    "sources": [
+      {
+        "title": "Official Philly311 services and contact information",
+        "url": "https://www.phila.gov/departments/philly311/"
+      },
+      {
+        "title": "Submit a service request through the City",
+        "url": "https://www.phila.gov/services/property-lots-housing/submit-a-service-request-with-311/"
+      }
+    ],
+    "suggestions": [
+      "When is my trash day?",
+      "How do I report a pothole?",
+      "How do I contact 311?"
+    ]
+  },
+  {
+    "id": "tree_emergency",
+    "title": "Fallen tree blocking access: call 911",
+    "reviewed": "2026-12-07",
+    "suggest_in_chat": false,
+    "paragraphs": [
+      "Philadelphia treats a fallen tree or branch obstructing a street or sidewalk, or landing on a home or car, as an emergency. Call 911 to report it.",
+      "If electrical wires are involved, also call PECO at (800) 841-4141. This chatbot cannot dispatch a crew or submit an emergency report."
+    ],
+    "sources": [
+      {
+        "title": "City guidance: downed trees",
+        "url": "https://www.phila.gov/services/trees-parks-the-environment/tree-related-services/storms-and-downed-trees/"
+      },
+      {
+        "title": "Parks & Recreation: tree emergencies",
+        "url": "https://www.phila.gov/departments/philadelphia-parks-recreation/street-tree-frequently-asked-questions/"
+      }
+    ]
+  },
+  {
+    "id": "tree_wires",
+    "title": "Tree on electrical wires: call PECO",
+    "reviewed": "2026-12-07",
+    "suggest_in_chat": false,
+    "paragraphs": [
+      "For a tree on electrical wires, call PECO’s emergency line: (800) 841-4141.",
+      "If a tree or branch is obstructing a street or sidewalk, or has landed on a home or car, call 911 as well. This chatbot cannot dispatch help."
+    ],
+    "sources": [
+      {
+        "title": "City guidance: downed trees and electrical wires",
+        "url": "https://www.phila.gov/services/trees-parks-the-environment/tree-related-services/storms-and-downed-trees/"
+      }
+    ]
+  },
+  {
+    "id": "trees",
+    "title": "Tree maintenance and safety",
+    "reviewed": "2026-12-07",
+    "paragraphs": [
+      "For routine street-tree maintenance, contact 311 or use the official tree-service instructions below. Parks & Recreation handles street trees; routine maintenance of yard trees on private property is the property owner’s responsibility.",
+      "If a fallen tree or branch is blocking street or sidewalk access, or has landed on a home or car, call 911. If it is on electrical wires, contact PECO at (800) 841-4141. This chat cannot dispatch help."
+    ],
+    "sources": [
+      {
+        "title": "Official street-tree maintenance and responsibility guidance",
+        "url": "https://www.phila.gov/departments/philadelphia-parks-recreation/street-tree-frequently-asked-questions/"
+      },
+      {
+        "title": "Report a downed tree: emergency versus routine help",
+        "url": "https://www.phila.gov/services/trees-parks-the-environment/tree-related-services/storms-and-downed-trees/"
+      }
+    ],
+    "suggestions": [
+      "How do I contact 311?"
+    ]
+  }
+]

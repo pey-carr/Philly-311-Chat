@@ -1,0 +1,136 @@
+{
+  "checked_at": "2026-11-27T18:59:54+00:00",
+  "scope": "HTTP reachability only. This does not review factual accuracy or source freshness.",
+  "results": [
+    {
+      "url": "https://atlas.phila.gov/voting",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "url": "https://philapark.org/violations/",
+      "status": "reachable",
+      "http_status": 206
+    },
+    {
+      "url": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/StreetSmartPHL/FeatureServer/1",
+      "status": "reachable",
+      "http_status": 206
+    },
+    {
+      "url": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Street_Centerline/FeatureServer/0",
+      "status": "reachable",
+      "http_status": 206
+    },
+    {
+      "url": "https://streetsmartphl.phila.gov/",
+      "status": "reachable",
+      "http_status": 206
+    },
+    {
+      "url": "https://vote.phila.gov/",
+      "status": "reachable",
+      "http_status": 206
+    },
+    {
+      "url": "https://www.pa.gov/services/vote/find-your-local-polling-place",
+      "status": "reachable",
+      "http_status": 206
+    },
+    {
+      "url": "https://www.phila.gov/2026-09-10-top-5-questions-people-ask-philly311/",
+      "status": "reachable",
+      "http_status": 206
+    },
+    {
+      "url": "https://www.phila.gov/departments/department-of-licenses-and-inspections/about/contact-us/#district-office-locations",
+      "status": "reachable",
+      "http_status": 206
+    },
+    {
+      "url": "https://www.phila.gov/departments/philly311/our-process/",
+      "status": "reachable",
+      "http_status": 206
+    },
+    {
+      "url": "https://www.phila.gov/programs/language-access-philly/",
+      "status": "reachable",
+      "http_status": 206
+    },
+    {
+      "url": "https://www.phila.gov/services/permits-violations-licenses/get-a-license/business-licenses/rental-and-property/get-a-rental-license/",
+      "status": "reachable",
+      "http_status": 206
+    },
+    {
+      "url": "https://www.phila.gov/services/permits-violations-licenses/make-an-appointment-with-the-permit-and-license-center/",
+      "status": "reachable",
+      "http_status": 206
+    },
+    {
+      "url": "https://www.phila.gov/services/property-lots-housing/track-a-service-request-with-311/",
+      "status": "reachable",
+      "http_status": 206
+    },
+    {
+      "url": "https://www.phila.gov/services/streets-sidewalks-alleys/report-a-problem-on-a-city-street-sidewalk-or-alley/report-a-pothole-or-other-street-damage/",
+      "status": "reachable",
+      "http_status": 206
+    },
+    {
+      "url": "https://www.phila.gov/services/streets-sidewalks-alleys/report-a-problem-on-a-city-street-sidewalk-or-alley/report-an-abandoned-vehicle/",
+      "status": "reachable",
+      "http_status": 206
+    },
+    {
+      "url": "https://www.phila.gov/services/streets-sidewalks-alleys/street-closures/",
+      "status": "reachable",
+      "http_status": 206
+    },
+    {
+      "url": "https://www.phila.gov/services/trash-recycling-city-upkeep/find-your-trash-and-recycling-collection-day/",
+      "status": "reachable",
+      "http_status": 206
+    },
+    {
+      "url": "https://www.phila.gov/services/trash-recycling-city-upkeep/report-a-problem-with-trash-recycling-or-city-upkeep/report-illegal-dumping/",
+      "status": "reachable",
+      "http_status": 206
+    },
+    {
+      "url": "https://www.phila.gov/services/trash-recycling-city-upkeep/report-a-problem-with-trash-recycling-or-city-upkeep/report-missed-trash-or-recycling-pickup/",
+      "status": "reachable",
+      "http_status": 206
+    },
+    {
+      "url": "https://www.phila.gov/services/trash-recycling-city-upkeep/report-a-problem-with-trash-recycling-or-city-upkeep/submit-a-service-request-with-311/",
+      "status": "reachable",
+      "http_status": 206
+    },
+    {
+      "url": "https://www.phila.gov/services/trash-recycling-city-upkeep/schedule-trash-collection-for-bulky-household-items/",
+      "status": "reachable",
+      "http_status": 206
+    },
+    {
+      "url": "https://www.phila.gov/services/water-gas-utilities/pay-or-dispute-a-water-bill/pay-a-water-bill/",
+      "status": "reachable",
+      "http_status": 206
+    },
+    {
+      "url": "https://www.phillypolice.com/",
+      "status": "reachable",
+      "http_status": 206
+    },
+    {
+      "url": "https://www.phillypolice.com/district/district-gis/",
+      "status": "reachable",
+      "http_status": 206
+    },
+    {
+      "url": "https://www.septa.org/customer-service",
+      "status": "reachable",
+      "http_status": 200
+    }
+  ]
+}

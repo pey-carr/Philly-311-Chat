@@ -1,0 +1,264 @@
+{
+  "synthetic_examples": 30,
+  "backend": {
+    "backend": "local_multilingual_model",
+    "model_ready": true,
+    "model_loading": false,
+    "model_unavailable": false,
+    "model_installed": true,
+    "directory_services": 43,
+    "query_storage": "None. Queries and rankings are not written to disk."
+  },
+  "counts": {
+    "direct": 20,
+    "clarification_contains_target": 10,
+    "fallback": 0,
+    "wrong_route": 0
+  },
+  "results": [
+    {
+      "question": "Where can I pick up a blue recycling container?",
+      "expected": "recycling_bin",
+      "actual": "clarification",
+      "choices": [
+        "recycling_bin"
+      ],
+      "outcome": "clarification_contains_target"
+    },
+    {
+      "question": "Where can I get a recycling bin?",
+      "expected": "recycling_bin",
+      "actual": "recycling_bin",
+      "choices": [],
+      "outcome": "direct"
+    },
+    {
+      "question": "Can I bring rubbish to a city drop off center?",
+      "expected": "dropoff",
+      "actual": "clarification",
+      "choices": [
+        "dropoff",
+        "dumping",
+        "missed"
+      ],
+      "outcome": "clarification_contains_target"
+    },
+    {
+      "question": "How do I dispose of leftover solvents?",
+      "expected": "hazardous_waste",
+      "actual": "clarification",
+      "choices": [
+        "hazardous_waste"
+      ],
+      "outcome": "clarification_contains_target"
+    },
+    {
+      "question": "Where can I take old paint?",
+      "expected": "hazardous_waste",
+      "actual": "clarification",
+      "choices": [
+        "hazardous_waste"
+      ],
+      "outcome": "clarification_contains_target"
+    },
+    {
+      "question": "Where can I donate unwanted household stuff?",
+      "expected": "donation",
+      "actual": "clarification",
+      "choices": [
+        "donation"
+      ],
+      "outcome": "clarification_contains_target"
+    },
+    {
+      "question": "A dead raccoon is lying in the roadway",
+      "expected": "dead_animal",
+      "actual": "clarification",
+      "choices": [
+        "dead_animal"
+      ],
+      "outcome": "clarification_contains_target"
+    },
+    {
+      "question": "The empty lot next door is overgrown and full of rubbish",
+      "expected": "vacant_lot",
+      "actual": "clarification",
+      "choices": [
+        "vacant_lot"
+      ],
+      "outcome": "clarification_contains_target"
+    },
+    {
+      "question": "Rats are running through the alley",
+      "expected": "rats",
+      "actual": "clarification",
+      "choices": [
+        "rats"
+      ],
+      "outcome": "clarification_contains_target"
+    },
+    {
+      "question": "I lost my birth certificate and need another copy",
+      "expected": "birth_certificate",
+      "actual": "birth_certificate",
+      "choices": [],
+      "outcome": "direct"
+    },
+    {
+      "question": "We want to apply for a marriage license",
+      "expected": "marriage_license",
+      "actual": "marriage_license",
+      "choices": [],
+      "outcome": "direct"
+    },
+    {
+      "question": "How do I get a certified copy of my marriage record?",
+      "expected": "marriage_record",
+      "actual": "marriage_record",
+      "choices": [],
+      "outcome": "direct"
+    },
+    {
+      "question": "Where can I look up who owns a property?",
+      "expected": "property_records",
+      "actual": "property_records",
+      "choices": [],
+      "outcome": "direct"
+    },
+    {
+      "question": "My landlord will not fix the leaking roof",
+      "expected": "property_maintenance",
+      "actual": "property_maintenance",
+      "choices": [],
+      "outcome": "direct"
+    },
+    {
+      "question": "The factory makes loud noise every night",
+      "expected": "industrial_noise",
+      "actual": "clarification",
+      "choices": [
+        "industrial_noise"
+      ],
+      "outcome": "clarification_contains_target"
+    },
+    {
+      "question": "The traffic signal is stuck on red",
+      "expected": "traffic_signal",
+      "actual": "traffic_signal",
+      "choices": [],
+      "outcome": "direct"
+    },
+    {
+      "question": "Somebody tagged the wall of my house",
+      "expected": "graffiti",
+      "actual": "graffiti",
+      "choices": [],
+      "outcome": "direct"
+    },
+    {
+      "question": "The lamp on my block keeps blinking",
+      "expected": "streetlight",
+      "actual": "streetlight",
+      "choices": [],
+      "outcome": "direct"
+    },
+    {
+      "question": "The light is broken",
+      "expected": "clarification",
+      "actual": "clarification",
+      "choices": [
+        "streetlight",
+        "traffic_signal",
+        "household_light"
+      ],
+      "outcome": "direct"
+    },
+    {
+      "question": "I need a permit",
+      "expected": "clarification",
+      "actual": "clarification",
+      "choices": [
+        "li_offices",
+        "rental_license",
+        "permit_appointment"
+      ],
+      "outcome": "direct"
+    },
+    {
+      "question": "I have a ticket",
+      "expected": "clarification",
+      "actual": "clarification",
+      "choices": [
+        "parking",
+        "tracking",
+        "transit"
+      ],
+      "outcome": "direct"
+    },
+    {
+      "question": "Someone spray painted my house",
+      "expected": "graffiti",
+      "actual": "graffiti",
+      "choices": [],
+      "outcome": "direct"
+    },
+    {
+      "question": "tree fell down and is blocking my street",
+      "expected": "tree_emergency",
+      "actual": "tree_emergency",
+      "choices": [],
+      "outcome": "direct"
+    },
+    {
+      "question": "Where is my polling place?",
+      "expected": "polling",
+      "actual": "polling",
+      "choices": [],
+      "outcome": "direct"
+    },
+    {
+      "question": "Can you explain quantum physics?",
+      "expected": "unknown",
+      "actual": "unknown",
+      "choices": [],
+      "outcome": "direct"
+    },
+    {
+      "question": "How do I bake a birthday cake?",
+      "expected": "unknown",
+      "actual": "unknown",
+      "choices": [],
+      "outcome": "direct"
+    },
+    {
+      "question": "Can you renew my passport?",
+      "expected": "unknown",
+      "actual": "unknown",
+      "choices": [],
+      "outcome": "direct"
+    },
+    {
+      "question": "Necesito una copia de mi certificado de nacimiento",
+      "expected": "birth_certificate",
+      "actual": "birth_certificate",
+      "choices": [],
+      "outcome": "direct"
+    },
+    {
+      "question": "Hay ratas en el callejon",
+      "expected": "rats",
+      "actual": "clarification",
+      "choices": [
+        "rats"
+      ],
+      "outcome": "clarification_contains_target"
+    },
+    {
+      "question": "Donde puedo conseguir un contenedor de reciclaje",
+      "expected": "recycling_bin",
+      "actual": "recycling_bin",
+      "choices": [],
+      "outcome": "direct"
+    }
+  ]
+}

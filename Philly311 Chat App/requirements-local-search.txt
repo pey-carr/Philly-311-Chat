@@ -1,0 +1,2 @@
+# Optional, isolated local meaning-based search. No API key or hosted inference.
+sentence-transformers==6.3.0

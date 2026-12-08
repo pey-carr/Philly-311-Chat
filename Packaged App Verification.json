@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-07",
+  "mode": "Copied package; no API key, no model weights, keyword fallback. Local HTTP verified on port 3111.",
+  "python_checks": 114,
+  "python_result": "pass",
+  "smoke_checks": [
+    {
+      "input": "Someone spray painted my house",
+      "expected": "graffiti",
+      "observed": "graffiti",
+      "result": "pass"
+    },
+    {
+      "input": "The light is broken",
+      "expected": "clarification",
+      "observed": "clarification",
+      "result": "pass"
+    },
+    {
+      "input": "Where is my polling place?",
+      "expected": "polling",
+      "observed": "polling",
+      "result": "pass"
+    },
+    {
+      "input": "tree fell down and is blocking my street",
+      "expected": "tree_emergency",
+      "observed": "tree_emergency",
+      "result": "pass"
+    }
+  ],
+  "health": {
+    "status": "ok",
+    "ai_available": false,
+    "reviewed": "2026-11-19",
+    "local_search": {
+      "backend": "local_keyword_search",
+      "model_ready": false,
+      "model_loading": false,
+      "model_unavailable": false,
+      "model_installed": false,
+      "directory_services": 43,
+      "query_storage": "None. Queries and rankings are not written to disk."
+    }
+  },
+  "client_checks": 39,
+  "client_result": "pass",
+  "client_method": "Executed the actual packaged client scenario script in a Node VM with its mocked DOM/API fixture."
+}
